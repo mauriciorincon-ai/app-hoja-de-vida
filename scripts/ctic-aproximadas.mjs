@@ -392,6 +392,54 @@ export function problemasDeAfirmacionesDeCtic(archivos) {
 }
 
 /**
+ * EL CALLBOT DE CTIC ESTÁ EN PROTOTIPO (decisión del dueño, 2026-12-16).
+ *
+ * El dueño diseñó UN callbot de asesoría general a pacientes —orientación, no
+ * consejo clínico— y su estado es «prototipo». Ni el sitio ni el corpus pueden
+ * subirlo de nivel (regla 5): una frase que junte «callbot» con producción,
+ * operación, uso real, piloto o despliegue en la misma oración rompe el build.
+ * El corte de oración es «.» o «;», y una negación inmediata («no está en
+ * producción», «is not in production») no cuenta. El perfil junta a propósito los agentes en
+ * producción de Vesting con el callbot de CTIC: ahí los separa el «;».
+ */
+const CALLBOT = String.raw`call\s?bots?`;
+const ESTADO_PRODUCTIVO = String.raw`(?<!\bno\s(?:está\s|es\s|se\s+encuentra\s|es\s+un\s)?)(?<!\bnot\s)(?<!\bsin\s)(?:en\s+(?:producción|operación|uso\s+real)|piloto|desplegad[oa]s?|in\s+(?:production|operation)|pilot|deployed|live)\b`;
+
+/** @type {{ patron: RegExp, que: string }[]} */
+export const CALLBOT_VETADO_DE_CTIC = [
+  {
+    patron: new RegExp(String.raw`\b${CALLBOT}\b[^.;]{0,160}?${ESTADO_PRODUCTIVO}`, "gi"),
+    que: "el callbot de CTIC está en prototipo: «el callbot, en prototipo»",
+  },
+  {
+    patron: new RegExp(String.raw`${ESTADO_PRODUCTIVO}[^.;]{0,160}?\b${CALLBOT}\b`, "gi"),
+    que: "el callbot de CTIC está en prototipo: «the callbot, in prototype»",
+  },
+];
+
+/**
+ * @param {{ archivo: string, texto: string }[]} archivos
+ * @returns {string[]} un problema por frase que sube de nivel al callbot, con archivo y línea
+ */
+export function problemasDeCallbotDeCtic(archivos) {
+  /** @type {string[]} */
+  const problemas = [];
+  for (const { archivo, texto } of archivos) {
+    const plano = texto.replace(/\n/g, " ");
+    for (const { patron, que } of CALLBOT_VETADO_DE_CTIC) {
+      for (const m of plano.matchAll(new RegExp(patron.source, patron.flags))) {
+        const linea = texto.slice(0, m.index ?? 0).split("\n").length;
+        problemas.push(
+          `${archivo}:${linea}: «${m[0].replace(/\s+/g, " ")}» — ${que}. El dueño lo diseñó y está en ` +
+            `prototipo; no se escribe como producción, piloto ni servicio en uso.`,
+        );
+      }
+    }
+  }
+  return problemas;
+}
+
+/**
  * @param {{ archivo: string, texto: string }[]} archivos
  * @returns {string[]} un problema por cifra exacta, con archivo y línea
  */

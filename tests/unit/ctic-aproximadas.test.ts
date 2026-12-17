@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   problemasDeAfirmacionesDeCtic,
+  problemasDeCallbotDeCtic,
   problemasDeCifrasRetiradasDeCtic,
   problemasDeCticExacta,
   problemasDeLiderazgoDeCtic,
@@ -216,6 +217,38 @@ describe("en CTIC el dueño lidera la estructuración, no la estrategia (decisi�
         "Lidero la estructuración de la estrategia institucional de inteligencia artificial y participo en " +
           "la estructuración del sistema de gestión. I lead the structuring of the institutional AI strategy. " +
           "En Vesting lideré la estrategia de datos; at Vesting I led the data strategy.",
+      ),
+    ).toEqual([]);
+  });
+});
+
+describe("el callbot de CTIC está en prototipo (decisión del dueño, 2026-12-16)", () => {
+  it("ninguna página ni documento lo sube de nivel, en español ni en inglés", () => {
+    const problemas = problemasDeCallbotDeCtic(archivosDelSitio);
+    expect(problemas, lista(problemas)).toEqual([]);
+  });
+
+  const juzgar = (texto: string) => problemasDeCallbotDeCtic([{ archivo: "x.md", texto }]);
+
+  it("caza producción, piloto, operación y uso real en los dos idiomas, aunque vengan partidos", () => {
+    expect(juzgar("El callbot de asesoría está en producción.")).toHaveLength(1);
+    expect(juzgar("En producción, el callbot responde a pacientes.")).toHaveLength(1);
+    expect(juzgar("El callbot está en\n    piloto con un grupo.")).toHaveLength(1);
+    expect(juzgar("El callbot ya está desplegado.")).toHaveLength(1);
+    expect(juzgar("The patient-advice callbot is in production.")).toHaveLength(1);
+    expect(juzgar("The callbot runs as a pilot today.")).toHaveLength(1);
+    expect(juzgar("Los pacientes ya usan el call bot en uso real.")).toHaveLength(1);
+    const rojo = juzgar("intro\nThe callbot is live.");
+    expect(rojo).toHaveLength(1);
+    expect(rojo[0]).toContain("x.md:2");
+  });
+
+  it("aprueba el prototipo, la negación y el perfil que junta los agentes de Vesting con el callbot", () => {
+    expect(
+      juzgar(
+        "Diseño un callbot de asesoría a pacientes, hoy en prototipo. " +
+          "The callbot is a prototype today. El callbot no está en producción. " +
+          "hasta 23 agentes en producción y documenté el proceso de una startup; hoy diseño un callbot, en prototipo, y lidero.",
       ),
     ).toEqual([]);
   });
