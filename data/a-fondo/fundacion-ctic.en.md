@@ -2,8 +2,8 @@
 slug: fundacion-ctic
 codigo: AF-10
 titulo: "Fundación CTIC — analytics in healthcare (2025–today)"
-resumen: "My current role: more than 25 analytical products in Power BI for some 20 leaders of some 15 processes, data governance and quality in healthcare, and the institutional AI strategy under UNE-ISO/IEC 42001:2025 with more than 20 instruments, more than 10 opportunities and half of them evaluated."
-cuando_usar: "Use this when they ask where he works now, about Fundación CTIC (2025–today), healthcare data, data quality, the institutional artificial intelligence strategy under UNE-ISO/IEC 42001:2025, the more than 20 instruments and the per-process dashboards."
+resumen: "My current role: more than 25 analytical products in Power BI for some 20 leaders of some 15 processes, data governance and quality in healthcare, the design of AI agents —a patient-advice callbot, in prototype— and the institutional AI strategy under UNE-ISO/IEC 42001:2025 with more than 20 instruments, more than 10 opportunities and half of them evaluated."
+cuando_usar: "Use this when they ask where he works now, about Fundación CTIC (2025–today), healthcare data, data quality, the institutional artificial intelligence strategy under UNE-ISO/IEC 42001:2025, the more than 20 instruments, the per-process dashboards and the AI agents he designs, a callbot among them."
 estado: aprobado
 ancla: "/proyectos/fundacion-ctic"
 actualizado: 2026-09-26
@@ -76,14 +76,14 @@ and agents make it possible to turn that information and the organizational know
 capabilities for assistance and execution. The agent frameworks I have worked with here are n8n,
 which was already the base of the agents at Vesting, and those of the LangChain ecosystem:
 LangChain, LangGraph, LangSmith and Langflow. With Microsoft Agent Framework and Claude Agent SDK,
-my work here has been experimentation and building prototypes. Enterprise architecture finally
+my work here has been experimentation and building prototypes. The patient-advice callbot, in prototype today, relies on Microsoft Foundry (formerly Azure AI Foundry), n8n and LangChain; I cover it in its own section. Enterprise architecture finally
 connects those solutions with the institution's processes, controls, responsibilities and
 objectives.
 
-The four functions my CV describes for this position are, in that order, analytics for
-decision-making, data governance and quality, monitoring with business intelligence and continuous
-improvement. The fifth, which did not fit in a bullet, is the one that today takes up most of my
-judgment: the institutional AI strategy under UNE-ISO/IEC 42001:2025, with more than 20 instruments of the
+Four of the functions my CV describes for this position are analytics for decision-making, data
+governance and quality, monitoring with business intelligence and continuous improvement. A fifth
+is the design of AI agents for the institution, a callbot in prototype among them. And the sixth,
+which did not fit in a bullet, is the one that today takes up most of my judgment: the institutional AI strategy under UNE-ISO/IEC 42001:2025, with more than 20 instruments of the
 management system in different states of progress.
 
 ## What I do not tell: patient data and confidentiality in healthcare
@@ -264,6 +264,16 @@ demonstrated. My current responsibility consists of leading the structuring of t
 helping to incorporate the principles and requirements of the standard into the way the
 organization governs its artificial intelligence initiatives, with the rigor needed to be able to
 demonstrate each advance.
+
+## A patient-advice callbot: designing an agent with controls
+
+<!-- seccion: un-callbot-de-asesoria-a-pacientes -->
+
+Besides analytics and strategy, at Fundación CTIC I design artificial intelligence agents for the institution. The first is a general patient-advice callbot. It gives general guidance: it is not a clinical assistant, it does not diagnose or recommend treatments, and it hands over to a person when needed. Today it is a prototype, and that is how I describe it: I do not present it as a service in operation.
+
+It relies on Microsoft Foundry (formerly Azure AI Foundry), n8n and LangChain. My work has been design, on four fronts. The conversation flow defines what the agent can resolve and when it must leave the conversation to a person. The architecture and integration define how its pieces connect to each other and to the institution. The evaluation sets the criteria by which it is judged to respond as it should, before bringing it near a patient. And the controls set what the agent must not do and keep a person in charge; in healthcare, besides, any personal data is governed by habeas data and Law 1581.
+
+It is the same distinction I learned at Vesting between an agent that works in a test and an agent ready to operate: a prototype like this is measured by its controls, not by how impressive it looks in a demo. And it is the kind of system the AI management system under UNE-ISO/IEC 42001:2025 is being structured for: one that is designed, evaluated and supervised with human owners.
 
 ## The ISO 42001 expert agent as support for the management system
 
@@ -597,6 +607,7 @@ indicators and their incorporation into the spaces where institutional performan
 | AI                | opportunities identified                   |             more than 10 |
 | AI                | use cases formally evaluated               |                     half |
 | AI                | initiatives prioritized · documented       |    some · the first ones |
+| AI                | AI agents in design · state                |    a callbot · prototype |
 | Management system | instruments: finished · under construction |       a third · the rest |
 
 In artificial intelligence, the strategy has made it possible to identify more than 10 opportunities,

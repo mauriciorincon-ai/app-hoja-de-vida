@@ -23,6 +23,17 @@ preguntas:
   - pregunta: "What does he do at Fundación CTIC?"
     espera: [fundacion-ctic]
     familia: trayectoria
+  - pregunta: "What AI agents does he design at Fundación CTIC?"
+    espera: [fundacion-ctic, casestudy-fundacion-ctic]
+    familia: trayectoria
+    nota: >-
+      Hiring-harness review (doc 07, 2026-12-16): a general patient-advice callbot, in
+      prototype (not about route adherence nor consultation information).
+  - pregunta: "What state is the Fundación CTIC callbot in?"
+    espera: [fundacion-ctic, casestudy-fundacion-ctic]
+    familia: trayectoria
+    nota: >-
+      Owner's decision (2026-12-16): prototype; the CTIC gate vetoes production and pilot.
   - pregunta: "Does he have experience with healthcare data?"
     espera: [fundacion-ctic]
     familia: trayectoria

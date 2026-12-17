@@ -42,6 +42,17 @@ preguntas:
   - pregunta: "¿Qué hace en la Fundación CTIC?"
     espera: [fundacion-ctic]
     familia: trayectoria
+  - pregunta: "¿Qué agentes de IA diseña en la Fundación CTIC?"
+    espera: [fundacion-ctic, casestudy-fundacion-ctic]
+    familia: trayectoria
+    nota: >-
+      Revisión del harness de hiring (doc 07, 2026-12-16): un callbot de asesoría general a
+      pacientes, en prototipo (no es de adherencia a rutas ni de información en consulta).
+  - pregunta: "¿En qué estado está el callbot de la Fundación CTIC?"
+    espera: [fundacion-ctic, casestudy-fundacion-ctic]
+    familia: trayectoria
+    nota: >-
+      Decisión del dueño (2026-12-16): prototipo; el gate de CTIC veta producción y piloto.
   - pregunta: "¿Tiene experiencia con datos del sector salud?"
     espera: [fundacion-ctic]
     familia: trayectoria

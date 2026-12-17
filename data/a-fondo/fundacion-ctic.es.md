@@ -2,8 +2,8 @@
 slug: fundacion-ctic
 codigo: AF-10
 titulo: "Fundación CTIC — analítica en salud (2025–hoy)"
-resumen: "Mi rol actual: más de 25 productos analíticos en Power BI para unos 20 líderes de unos 15 procesos, gobierno y calidad de datos en salud, y la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025 con más de 20 instrumentos, más de 10 oportunidades y la mitad evaluadas."
-cuando_usar: "Úsalo cuando pregunten dónde trabaja actualmente, por la Fundación CTIC (2025–hoy), datos del sector salud, calidad de datos, la estrategia institucional de inteligencia artificial bajo UNE-ISO/IEC 42001:2025, los más de 20 instrumentos y los tableros de control por proceso."
+resumen: "Mi rol actual: más de 25 productos analíticos en Power BI para unos 20 líderes de unos 15 procesos, gobierno y calidad de datos en salud, el diseño de agentes de IA —un callbot de asesoría a pacientes, en prototipo— y la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025 con más de 20 instrumentos, más de 10 oportunidades y la mitad evaluadas."
+cuando_usar: "Úsalo cuando pregunten dónde trabaja actualmente, por la Fundación CTIC (2025–hoy), datos del sector salud, calidad de datos, la estrategia institucional de inteligencia artificial bajo UNE-ISO/IEC 42001:2025, los más de 20 instrumentos, los tableros de control por proceso y los agentes de IA que diseña, entre ellos un callbot."
 estado: aprobado
 ancla: "/proyectos/fundacion-ctic"
 actualizado: 2026-09-26
@@ -53,9 +53,9 @@ Trabajo en línea directa con la Dirección de Planeación y con las subdireccio
 
 <!-- seccion: los-tres-campos-que-reune-el-rol -->
 
-Este rol reúne los tres campos sobre los que he construido mi perfil profesional. La ingeniería y la analítica de datos proporcionan la estructura necesaria para representar la realidad institucional mediante información confiable: en la Fundación CTIC eso se traduce en modelos de análisis y visualización para líderes administrativos y asistenciales, en procesos de limpieza, integración y estandarización de datos, y en tableros de control por procesos para el seguimiento de indicadores clave. Las aplicaciones y los agentes de inteligencia artificial permiten convertir esa información y el conocimiento organizacional en nuevas capacidades de asistencia y ejecución. Los frameworks de agentes con los que he trabajado aquí son n8n, que ya era la base de los agentes en Vesting, y los del ecosistema de LangChain: LangChain, LangGraph, LangSmith y Langflow. Con Microsoft Agent Framework y Claude Agent SDK, mi trabajo aquí ha sido de experimentación y creación de prototipos. La arquitectura empresarial conecta finalmente esas soluciones con los procesos, los controles, las responsabilidades y los objetivos de la institución.
+Este rol reúne los tres campos sobre los que he construido mi perfil profesional. La ingeniería y la analítica de datos proporcionan la estructura necesaria para representar la realidad institucional mediante información confiable: en la Fundación CTIC eso se traduce en modelos de análisis y visualización para líderes administrativos y asistenciales, en procesos de limpieza, integración y estandarización de datos, y en tableros de control por procesos para el seguimiento de indicadores clave. Las aplicaciones y los agentes de inteligencia artificial permiten convertir esa información y el conocimiento organizacional en nuevas capacidades de asistencia y ejecución. Los frameworks de agentes con los que he trabajado aquí son n8n, que ya era la base de los agentes en Vesting, y los del ecosistema de LangChain: LangChain, LangGraph, LangSmith y Langflow. Con Microsoft Agent Framework y Claude Agent SDK, mi trabajo aquí ha sido de experimentación y creación de prototipos. El callbot de asesoría a pacientes, hoy en prototipo, se apoya en Microsoft Foundry (antes Azure AI Foundry), n8n y LangChain; lo cuento en su propia sección. La arquitectura empresarial conecta finalmente esas soluciones con los procesos, los controles, las responsabilidades y los objetivos de la institución.
 
-Las cuatro funciones que describe mi hoja de vida para este cargo son, en ese orden, analítica para la toma de decisiones, gobierno y calidad de datos, monitoreo con inteligencia de negocios y mejora continua. La quinta, que no cabía en una viñeta, es la que hoy ocupa la mayor parte de mi criterio: la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025, con más de 20 instrumentos del sistema de gestión en distintos estados de avance.
+Cuatro de las funciones que describe mi hoja de vida para este cargo son analítica para la toma de decisiones, gobierno y calidad de datos, monitoreo con inteligencia de negocios y mejora continua. Una quinta es el diseño de agentes de IA para la institución, entre ellos un callbot en prototipo. Y la sexta, que no cabía en una viñeta, es la que hoy ocupa la mayor parte de mi criterio: la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025, con más de 20 instrumentos del sistema de gestión en distintos estados de avance.
 
 ## Lo que no cuento: datos de pacientes y confidencialidad en salud
 
@@ -128,6 +128,16 @@ La estrategia incorpora además la gestión del ciclo de vida. Una iniciativa no
 Como parte de la estructuración del sistema de gestión, el trabajo comprende hoy más de 20 instrumentos institucionales, entre ellos políticas, procedimientos, matrices de evaluación, criterios para casos de uso y mecanismos de seguimiento: un tercio están terminados y el resto en construcción. Su avance se mide por nivel de definición, revisión, aprobación y aplicación, no únicamente por la existencia del documento.
 
 Mi objetivo no es declarar que la institución ya cuenta con una certificación o que el sistema de gestión se encuentra completamente implementado, salvo que esos hitos sean alcanzados y puedan demostrarse formalmente. Mi responsabilidad actual consiste en liderar la estructuración de la estrategia y contribuir a incorporar los principios y requisitos de la norma en la forma en que la organización gobierna sus iniciativas de inteligencia artificial, con el rigor necesario para poder demostrar cada avance.
+
+## Un callbot de asesoría a pacientes: diseñar un agente con controles
+
+<!-- seccion: un-callbot-de-asesoria-a-pacientes -->
+
+Además de la analítica y de la estrategia, en la Fundación CTIC diseño agentes de inteligencia artificial para la institución. El primero es un callbot de asesoría general a pacientes. Orienta de forma general: no es un asistente clínico, no diagnostica ni recomienda tratamientos, y pasa a una persona cuando hace falta. Hoy está en prototipo, y así lo cuento: no lo presento como un servicio en operación.
+
+Se apoya en Microsoft Foundry (antes Azure AI Foundry), n8n y LangChain. Mi trabajo ha sido de diseño, en cuatro frentes. El flujo conversacional define qué puede resolver el agente y en qué momento debe dejar la conversación a una persona. La arquitectura y la integración definen cómo se conectan sus piezas entre sí y con la institución. La evaluación fija con qué criterios se juzga que responde como debe, antes de acercarlo a un paciente. Y los controles fijan lo que el agente no debe hacer y dejan a una persona al mando; en salud, además, cualquier dato personal se rige por el habeas data y la Ley 1581.
+
+Es la misma distinción que aprendí en Vesting entre un agente que funciona en una prueba y un agente preparado para operar: un prototipo de este tipo se mide por sus controles, no por lo que impresiona en una demostración. Y es la clase de sistema para la que se estructura el sistema de gestión de IA bajo UNE-ISO/IEC 42001:2025: uno que se diseña, se evalúa y se supervisa con responsables humanos.
 
 ## El agente experto en ISO 42001 como apoyo al sistema de gestión
 
@@ -288,6 +298,7 @@ Actualmente, más de 25 soluciones analíticas en Power BI se encuentran en uso 
 | IA                 | oportunidades identificadas                |                 más de 10 |
 | IA                 | casos de uso evaluados formalmente         |                  la mitad |
 | IA                 | iniciativas priorizadas · documentadas     |    algunas · las primeras |
+| IA                 | agentes de IA en diseño · estado           |    un callbot · prototipo |
 | Sistema de gestión | instrumentos: terminados · en construcción |      un tercio · el resto |
 
 En inteligencia artificial, la estrategia ha permitido identificar más de 10 oportunidades, evaluar formalmente la mitad y tener unas iniciativas ya priorizadas para exploración, validación o desarrollo progresivo. De ellas, las primeras cuentan con propósito, responsable, resultados esperados, información requerida, riesgos iniciales y criterios de evaluación documentados.

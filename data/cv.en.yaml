@@ -8,22 +8,28 @@
 identidad:
   nombre: "Henry Rincón"
   nombreCompleto: "Henry Mauricio Rincón Caro"
-  eyebrow: "AI & Analytics Engineer · Industrial Engineer"
+  eyebrow: "AI Engineer · Data Science · BI & Analytics"
   titular: "From industrial engineering to AI agents: data, platforms and decisions."
   resumen: >-
-    Data leader and AI engineer (AI-103 and AI-300, in progress) · Analytics
-    Engineer (DP-600). I design analytics platforms on Microsoft Fabric and have taken AI
-    agents to production — and this résumé is the sample: walk through it and
-    ask.
+    AI engineering, data science and BI: I design AI agents, build predictive
+    models and create BI from scratch in Power BI and Microsoft Fabric
+    (DP-600; AI-103 and AI-300, in progress). This résumé is the sample: walk
+    through it and ask.
   perfil: >-
     Industrial Engineer (Javeriana) with more than ten years of career —from
     process engineering to data and AI— in healthcare, technology, banking,
-    transport, logistics and education. Today I lead the structuring of the
-    institutional AI strategy under ISO/IEC 42001, take part in that of the
-    management system and built the institution's BI from scratch, with
-    more than 25 analytics products in Power BI. Before that, also from
-    scratch, I designed the data platform of an AI-agent startup on Microsoft Fabric. On my own I build apps and agents with RAG
-    and evaluation. Microsoft-certified as a Fabric Analytics Engineer
+    transport, logistics and education. In AI, I built real-time monitoring
+    for up to 23 agents in production and documented the process with which
+    a startup built the 27 in its inventory; today I design a patient-advice
+    callbot, in prototype, and lead the structuring of the institutional AI
+    strategy under ISO/IEC 42001. In data science, I built a demand model
+    for TransMilenio with scikit-learn, validated with RMSE in temporal
+    order; in my research I model with discrete-event simulation and
+    optimization, and I hold IBM's Data Science Professional Certificate. In
+    BI, I created from scratch the post-operational analysis BI at
+    TransMilenio and the one at Fundación CTIC, with more than 25 analytics
+    products in Power BI, and designed on Microsoft Fabric the data platform
+    of that startup; Microsoft-certified as a Fabric Analytics Engineer
     (DP-600), on the way to AI-103 and AI-300. Want to know anything else?
     Ask this résumé's chat.
   ubicacion: "Bogotá, Colombia · Open to international relocation and remote work"
@@ -44,10 +50,12 @@ trayectoria:
     proyecto: "fundacion-ctic"
     descripcion: >-
       Analytics, data governance and AI strategy (ISO/IEC 42001) for
-      administrative and clinical decisions in healthcare.
+      administrative and clinical decisions in healthcare, and design of AI
+      agents, a callbot among them.
     bullets:
-      - "I lead the structuring of the institutional AI strategy under UNE-ISO/IEC 42001:2025: more than 10 opportunities identified, half of them evaluated and some already prioritized."
       - "I built the institution's BI from scratch: more than 25 analytics products in Power BI for some 20 administrative and clinical leaders of some 15 processes and between 100 and 200 users (estimated)."
+      - "I design AI agents for the institution, among them a general patient-advice callbot —guidance, not clinical advice— with Microsoft Foundry (formerly Azure AI Foundry), n8n and LangChain: conversation flow, architecture and integration, evaluation and controls; today in prototype."
+      - "I lead the structuring of the institutional AI strategy under UNE-ISO/IEC 42001:2025: more than 10 opportunities identified, half of them evaluated and some already prioritized."
       - "Institutional data governance and quality, under Colombia's habeas data regime and Law 1581."
       - "Process-based control dashboards and improvement plans: 50+ indicators addressed and close to 60% less effort preparing information (estimated on my own work)."
       - "I take part in structuring the AI management system: more than 20 instruments, a third finished and the ISO 42001 Expert agent that reviews them."
@@ -90,10 +98,10 @@ trayectoria:
       architecture, governance, real-time agent monitoring and a replicable
       core process.
     bullets:
-      - "Designed and built from scratch the data ecosystem for AI-agent analytics on Microsoft Fabric (data warehouse + distributed processing on a lakehouse): 12 clients, 120 tables and 1,000 events per day."
-      - "Defined the data governance to integrate client and system data, with each client isolated in its own workspace."
       - "Built real-time monitoring for the agents in production: up to 23 monitored at once."
       - "Documented the replicable 11-stage core process used to build the 27 agents in the inventory."
+      - "Designed and built from scratch the data ecosystem for AI-agent analytics on Microsoft Fabric (data warehouse + distributed processing on a lakehouse): 12 clients, 120 tables and 1,000 events per day."
+      - "Defined the data governance to integrate client and system data, with each client isolated in its own workspace."
       - "Power BI dashboards: 5+ analytics products, with about 20 users."
   - periodo: "2023"
     rol: "Senior Analytics and Reporting Analyst"
@@ -527,7 +535,7 @@ proyectos:
       The institution's BI, built from scratch: analysis and visualization
       models for administrative and clinical leaders, institutional data governance and quality, and process-based
       control dashboards.
-    stack: ["Analytics", "Data governance", "AI strategy", "ISO/IEC 42001", "Power BI"]
+    stack: ["Analytics", "Data governance", "AI strategy", "AI agents", "ISO/IEC 42001", "Power BI"]
     casestudy:
       titular: "My current role: the analytics a healthcare institution uses to measure and decide, and the strategy it uses to govern its artificial intelligence under UNE-ISO/IEC 42001:2025."
       contexto: >-
@@ -578,6 +586,13 @@ proyectos:
             and criteria—, a third of them finished. To review them I built the ISO 42001 expert agent I
             publish in the portfolio: it cites the standard or declares the gap, and no ruling moves
             forward without a person.
+        - titulo: "Agents with controls, starting with a callbot"
+          texto: >-
+            I design AI agents for the institution. The first is a general patient-advice callbot:
+            it gives guidance, not clinical advice, and hands over to a person when it must. It is
+            in prototype, with Microsoft Foundry (formerly Azure AI Foundry), n8n and LangChain. I
+            designed its conversation flow, its architecture and integration, its evaluation and
+            its controls, under Law 1581.
       impacto:
         - "more than 25 analytical products in use for some 20 leaders across some 15 processes and between 100 and 200 users (estimated)."
         - "About 60% less effort preparing information (estimated on my own work); some ten analysis plans under follow-up."
@@ -904,6 +919,27 @@ skills:
       - "Copilot Studio"
       - "Vercel AI SDK, multi-provider"
       - "RAG, guardrails & circuit breaker — this site's chat"
+  - id: ia-y-ml
+    grupo: "Machine learning & data science"
+    items:
+      - "scikit-learn"
+      - "Pandas & NumPy"
+      - "Jupyter"
+      - "NLP"
+      - "PyTorch — exploring"
+      - "TensorFlow — exploring"
+  - id: bi-y-decision
+    grupo: "BI & decision-making"
+    items:
+      - "Power BI"
+      - "Power Apps"
+      - "Power Automate"
+      - "Data storytelling"
+      - "KPIs"
+      - "Data governance & quality"
+      - "Shiny (R)"
+      - "Tableau"
+      - "Looker Studio"
   - id: plataforma-de-datos
     grupo: "Data platform"
     items:
@@ -940,27 +976,6 @@ skills:
       - "Snowflake: Snowpark, Cortex AI & Dynamic Tables — prototype"
       - "Airflow — studying"
       - "PySpark — studying"
-  - id: ia-y-ml
-    grupo: "Machine learning & data science"
-    items:
-      - "PyTorch — exploring"
-      - "TensorFlow — exploring"
-      - "scikit-learn"
-      - "NLP"
-      - "Pandas & NumPy"
-      - "Jupyter"
-  - id: bi-y-decision
-    grupo: "BI & decision-making"
-    items:
-      - "Power BI"
-      - "Power Apps"
-      - "Power Automate"
-      - "Data storytelling"
-      - "KPIs"
-      - "Data governance & quality"
-      - "Shiny (R)"
-      - "Tableau"
-      - "Looker Studio"
   - id: ingenieria
     grupo: "Software engineering"
     items:
