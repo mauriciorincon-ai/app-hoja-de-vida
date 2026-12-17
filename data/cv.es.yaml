@@ -9,29 +9,35 @@
 identidad:
   nombre: "Henry Rincón"
   nombreCompleto: "Henry Mauricio Rincón Caro"
-  eyebrow: "AI & Analytics Engineer · Ingeniero Industrial"
+  eyebrow: "AI Engineer · Data Science · BI & Analytics"
   titular: "De la ingeniería industrial a los agentes de IA: datos, plataformas y decisiones."
   # Revisión post-S8 (2026-09-12): AI-103 se nombra CON «en curso» (gate de
   # contenido) y el cierre invita en vez de retar (decisión del dueño).
   resumen: >-
-    Líder de datos e ingeniero de IA (AI-103 y AI-300, en curso) · Analytics
-    Engineer (DP-600). Diseño plataformas analíticas en Microsoft Fabric y he llevado
-    agentes de IA a producción — y esta hoja de vida es la muestra: recórrela
-    y pregúntale.
+    Ingeniería de IA, ciencia de datos y BI: diseño agentes de IA, construyo
+    modelos predictivos y creo BI desde cero en Power BI y Microsoft Fabric
+    (DP-600; AI-103 y AI-300, en curso). Esta hoja de vida es la muestra:
+    recórrela y pregúntale.
   # Frase del chat (pack §3) restituida en S3: el chat ya es real
   # Revisión post-S8: sin cifras — los logros tienen su sección — y con lo que
   # el dueño hace HOY (estrategia de IA e ISO/IEC 42001).
   perfil: >-
     Ingeniero Industrial (Javeriana) con más de diez años de trayectoria —de
     la ingeniería de procesos a los datos y la IA— en salud, tecnología,
-    banca, transporte, logística y educación. Hoy lidero la estructuración de
-    la estrategia institucional de IA bajo ISO/IEC 42001, participo en la del
-    sistema de gestión y creé desde cero el BI de la institución, con más de 25
-    productos analíticos en Power BI. Antes, también desde cero, diseñé la
-    plataforma de datos de una startup de agentes de IA en Microsoft Fabric. Por mi cuenta construyo apps y agentes con RAG
-    y evaluación. Certificado por Microsoft como Fabric Analytics Engineer
-    (DP-600), en ruta al AI-103 y al AI-300. ¿Quieres saber algo más?
-    Pregúntaselo al chat de esta hoja de vida.
+    banca, transporte, logística y educación. En IA, construí el monitoreo en
+    tiempo real de hasta 23 agentes en producción y documenté el proceso con
+    el que una startup construyó los 27 de su inventario; hoy diseño un
+    callbot de asesoría a pacientes, en prototipo, y lidero la estructuración
+    de la estrategia institucional de IA bajo ISO/IEC 42001. En ciencia de
+    datos, construí para TransMilenio un modelo de demanda con scikit-learn,
+    validado con RMSE en orden temporal; en mis investigaciones modelo con
+    simulación de eventos discretos y optimización, y tengo el Certificado
+    Profesional en Ciencia de Datos de IBM. En BI, creé desde cero el del
+    análisis post-operacional de TransMilenio y el de la Fundación CTIC, con
+    más de 25 productos analíticos en Power BI, y diseñé en Microsoft Fabric
+    la plataforma de datos de esa startup; certificado por Microsoft como
+    Fabric Analytics Engineer (DP-600), en ruta al AI-103 y al AI-300.
+    ¿Quieres saber algo más? Pregúntaselo al chat de esta hoja de vida.
   # La disponibilidad de reubicación es señal DELIBERADA para recruiters (pack §1)
   ubicacion: "Bogotá, Colombia · Abierto a reubicación internacional y trabajo remoto"
   email: "mauricio.hmrc@gmail.com"
@@ -52,10 +58,12 @@ trayectoria:
     proyecto: "fundacion-ctic"
     descripcion: >-
       Analítica, gobierno de datos y estrategia de IA (ISO/IEC 42001) para
-      decisiones administrativas y asistenciales en salud.
+      decisiones administrativas y asistenciales en salud, y diseño de agentes
+      de IA, entre ellos un callbot.
     bullets:
-      - "Lidero la estructuración de la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025: más de 10 oportunidades identificadas, la mitad evaluadas y unas ya priorizadas."
       - "Creé desde cero el BI de la institución: más de 25 productos analíticos en Power BI para unos 20 líderes administrativos y asistenciales de unos 15 procesos y entre 100 y 200 usuarios (estimado)."
+      - "Diseño agentes de IA para la institución, entre ellos un callbot de asesoría general a pacientes —orientación, no consejo clínico— con Microsoft Foundry (antes Azure AI Foundry), n8n y LangChain: flujo conversacional, arquitectura e integración, evaluación y controles; hoy en prototipo."
+      - "Lidero la estructuración de la estrategia institucional de IA bajo UNE-ISO/IEC 42001:2025: más de 10 oportunidades identificadas, la mitad evaluadas y unas ya priorizadas."
       - "Gobierno y calidad de datos institucional, bajo el régimen de habeas data y la Ley 1581."
       - "Tableros de control por procesos y planes de mejora: 50+ indicadores intervenidos y cerca de 60 % menos esfuerzo en la preparación de la información (estimado sobre mi propio trabajo)."
       - "Participo en la estructuración del sistema de gestión de IA: más de 20 instrumentos, un tercio listos y el agente Experto ISO 42001 que los revisa."
@@ -100,10 +108,10 @@ trayectoria:
       arquitectura, gobernanza, monitoreo de agentes en tiempo real y proceso
       core replicable.
     bullets:
-      - "Diseñé e implementé desde cero el ecosistema de datos para analítica de agentes de IA en Microsoft Fabric (Data Warehouse + procesamiento distribuido sobre un lakehouse): 12 clientes, 120 tablas y 1.000 eventos por día."
-      - "Definí la gobernanza de datos para integrar información de clientes y sistemas, con cada cliente aislado en su propio workspace."
       - "Construí el monitoreo en tiempo real de los agentes en producción: hasta 23 vigilados a la vez."
       - "Documenté el proceso core replicable, de 11 etapas, con el que se construyeron los 27 agentes del inventario."
+      - "Diseñé e implementé desde cero el ecosistema de datos para analítica de agentes de IA en Microsoft Fabric (Data Warehouse + procesamiento distribuido sobre un lakehouse): 12 clientes, 120 tablas y 1.000 eventos por día."
+      - "Definí la gobernanza de datos para integrar información de clientes y sistemas, con cada cliente aislado en su propio workspace."
       - "Tableros en Power BI: 5+ productos analíticos, con unos 20 usuarios."
   - periodo: "2023"
     rol: "Analista Senior de Analítica y Reportes"
@@ -545,7 +553,7 @@ proyectos:
       El BI de la institución, creado desde cero: modelos de análisis y
       visualización para líderes administrativos y asistenciales, gobierno y calidad de datos institucional, y tableros de
       control por procesos.
-    stack: ["Analítica", "Gobierno de datos", "Estrategia de IA", "ISO/IEC 42001", "Power BI"]
+    stack: ["Analítica", "Gobierno de datos", "Estrategia de IA", "Agentes de IA", "ISO/IEC 42001", "Power BI"]
     casestudy:
       titular: "Mi rol actual: la analítica con la que una institución de salud mide y decide, y la estrategia con la que gobierna su inteligencia artificial bajo UNE-ISO/IEC 42001:2025."
       contexto: >-
@@ -598,6 +606,13 @@ proyectos:
             y criterios—, un tercio de ellos terminados. Para revisarlos construí el agente experto en ISO
             42001 que publico en el portafolio: cita la norma o declara el vacío, y ningún dictamen
             avanza sin una persona.
+        - titulo: "Agentes con controles, empezando por un callbot"
+          texto: >-
+            Diseño agentes de IA para la institución. El primero es un callbot de asesoría general
+            a pacientes: orienta, no da consejo clínico y pasa a una persona cuando debe. Está en
+            prototipo, con Microsoft Foundry (antes Azure AI Foundry), n8n y LangChain. Dejé
+            diseñados su flujo conversacional, su arquitectura e integración, su evaluación y sus
+            controles, bajo la Ley 1581.
       impacto:
         - "más de 25 productos analíticos en uso para unos 20 líderes de unos 15 procesos y entre 100 y 200 usuarios (estimado)."
         - "Cerca de 60% menos esfuerzo en la preparación de la información (estimado sobre mi propio trabajo); una decena de planes de análisis en seguimiento."
@@ -942,6 +957,27 @@ skills:
       - "Copilot Studio"
       - "Vercel AI SDK, multiproveedor"
       - "RAG, guardrails y circuit breaker — el chat de este sitio"
+  - id: ia-y-ml
+    grupo: "Machine learning y ciencia de datos"
+    items:
+      - "scikit-learn"
+      - "Pandas y NumPy"
+      - "Jupyter"
+      - "NLP"
+      - "PyTorch — en exploración"
+      - "TensorFlow — en exploración"
+  - id: bi-y-decision
+    grupo: "BI & decisión"
+    items:
+      - "Power BI"
+      - "Power Apps"
+      - "Power Automate"
+      - "Data storytelling"
+      - "KPIs"
+      - "Gobernanza y calidad de datos"
+      - "Shiny (R)"
+      - "Tableau"
+      - "Looker Studio"
   - id: plataforma-de-datos
     grupo: "Plataforma de datos"
     items:
@@ -978,27 +1014,6 @@ skills:
       - "Snowflake: Snowpark, Cortex AI y Dynamic Tables — prototipo"
       - "Airflow — en estudio"
       - "PySpark — en estudio"
-  - id: ia-y-ml
-    grupo: "Machine learning y ciencia de datos"
-    items:
-      - "PyTorch — en exploración"
-      - "TensorFlow — en exploración"
-      - "scikit-learn"
-      - "NLP"
-      - "Pandas y NumPy"
-      - "Jupyter"
-  - id: bi-y-decision
-    grupo: "BI & decisión"
-    items:
-      - "Power BI"
-      - "Power Apps"
-      - "Power Automate"
-      - "Data storytelling"
-      - "KPIs"
-      - "Gobernanza y calidad de datos"
-      - "Shiny (R)"
-      - "Tableau"
-      - "Looker Studio"
   - id: ingenieria
     grupo: "Ingeniería de software"
     items:
