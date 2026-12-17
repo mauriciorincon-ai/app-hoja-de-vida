@@ -39,7 +39,7 @@ un documento nuevo toma el siguiente número libre; un código retirado no se re
 | 10 | AF-19 | `como-aprendo` | aprobado | 17 | 0 | `#certificaciones` |
 | 11 | AF-01 | `como-trabajo` | aprobado | 29 | 0 | `#perfil` |
 | 12 | AF-14 | `fabric-en-la-practica` | aprobado | 22 | 0 | `#skills-plataforma-de-datos` |
-| 13 | AF-10 | `fundacion-ctic` | aprobado | 25 | 0 | `/proyectos/fundacion-ctic` |
+| 13 | AF-10 | `fundacion-ctic` | aprobado | 26 | 0 | `/proyectos/fundacion-ctic` |
 | 14 | AF-17 | `gobierno-de-datos-y-de-ia` | aprobado | 27 | 0 | `#skills-bi-y-decision` |
 | 15 | AF-03 | `inglopres` | aprobado | 10 | 0 | `/proyectos/inglopres` |
 | 16 | AF-24 | `las-investigaciones` | aprobado | 32 | 0 | `/portafolio/investigaciones` |
@@ -53,7 +53,7 @@ un documento nuevo toma el siguiente número libre; un código retirado no se re
 | 24 | AF-07 | `transmilenio-cm` | aprobado | 18 | 0 | `/proyectos/transmilenio-cm` |
 | 25 | AF-09 | `vesting` | aprobado | 24 | 0 | `/proyectos/vesting` |
 
-**25 documentos · 541 subsecciones · 148.824 palabras · 0 `[CONFIRMAR]` por resolver · 25 aprobados.**
+**25 documentos · 542 subsecciones · 149.134 palabras · 0 `[CONFIRMAR]` por resolver · 25 aprobados.**
 
 <!-- tabla-de-documentos:fin -->
 
