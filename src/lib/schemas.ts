@@ -116,27 +116,42 @@ export const cvSchema = z.object({
   // texto del periodo — un dato que dependía de una palabra. Ahora son datos.
   estudios: z
     .array(
-      z.object({
-        titulo: z.string().min(1),
-        institucion: z.string().min(1),
-        // Vacío hasta que el dueño ponga los años: no se inventa una fecha.
-        periodo: z.string().default(""),
-        nota: z.string().default(""),
-        // Revisión post-S8: icono monolínea de la institución, como dato.
-        icono: z.enum(ICONOS_FORMACION).default("universidad"),
-        // Logo de la institución en `public/logos/` (post-S8). Si está, va en
-        // vez del icono; el test de contenido exige que el archivo exista.
-        logo: z.string().regex(ARCHIVO_LOGO).optional(),
-        // Altura del logo en px (post-S8, a pedido del dueño): un escudo cuadrado
-        // pesa menos que un logotipo ancho a la misma altura, así que la altura
-        // es dato. Acotada para que ningún logo sea cartel.
-        logoAlto: z
-          .number()
-          .int()
-          .min(LOGO_ALTO_MIN)
-          .max(LOGO_ALTO_MAX)
-          .default(LOGO_ALTO),
-      }),
+      z
+        .object({
+          titulo: z.string().min(1),
+          institucion: z.string().min(1),
+          // Vacío hasta que el dueño ponga los años: no se inventa una fecha.
+          periodo: z.string().default(""),
+          nota: z.string().default(""),
+          // Revisión post-S8: icono monolínea de la institución, como dato.
+          icono: z.enum(ICONOS_FORMACION).default("universidad"),
+          // Logo de la institución en `public/logos/` (post-S8). Si está, va en
+          // vez del icono; el test de contenido exige que el archivo exista.
+          logo: z.string().regex(ARCHIVO_LOGO).optional(),
+          // Altura del logo en px (post-S8, a pedido del dueño): un escudo cuadrado
+          // pesa menos que un logotipo ancho a la misma altura, así que la altura
+          // es dato. Acotada para que ningún logo sea cartel.
+          logoAlto: z
+            .number()
+            .int()
+            .min(LOGO_ALTO_MIN)
+            .max(LOGO_ALTO_MAX)
+            .default(LOGO_ALTO),
+          // El estado de un estudio (2026-12-19), como el de una certificación:
+          // «en curso» se pinta con chip y NO lleva fecha de inicio (decisión del
+          // dueño): solo el grado estimado, en `periodo`, y su fecha ISO en
+          // `finEstimado`, que es la que vigila `estudioVencido`.
+          estado: z.enum(["terminado", "en curso"]).default("terminado"),
+          finEstimado: z
+            .string()
+            .regex(/^\d{4}-\d{2}-\d{2}$/, "finEstimado must be an ISO date")
+            .optional(),
+        })
+        .refine((e) => e.estado === "terminado" || !!e.finEstimado, {
+          message:
+            "un estudio «en curso» declara `finEstimado` (el grado estimado)",
+          path: ["finEstimado"],
+        }),
     )
     .default([]),
   logros: z

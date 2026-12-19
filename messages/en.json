@@ -596,6 +596,7 @@
     "enPreparacion": "In preparation"
   },
   "estudios": {
+    "enCurso": "In progress",
     "sinPeriodo": "No date declared"
   },
   "skills": {
