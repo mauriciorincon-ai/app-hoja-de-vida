@@ -199,6 +199,16 @@ trayectoria:
 # `periodo` va vacío hasta que pongas los años — no se inventa una fecha.
 estudios:
   # Del PDF «Hoja de vida 2024-I» del dueño (2026-09-10); la revisión fina del contenido es del S8.
+  # Maestría en curso (decisión del dueño, 2026-12-19): sin fecha de inicio; solo «en curso» y el grado estimado.
+  - titulo: "Maestría en Gerencia en Inteligencia Artificial"
+    institucion: "Universidad Ean · Bogotá"
+    periodo: "Grado estimado: primer semestre de 2028"
+    estado: en curso
+    finEstimado: "2028-06-30"
+    icono: universidad
+    logo: ean.svg
+    logoAlto: 30
+    nota: "Dirección estratégica de la inteligencia artificial en las organizaciones: gerencia, IA generativa, aprendizaje automático, ética, regulación, sostenibilidad y computación cuántica."
   - titulo: "Ingeniería Industrial, énfasis en Inteligencia Analítica de Datos"
     institucion: "Pontificia Universidad Javeriana · Bogotá"
     periodo: "2009 — 2016"
