@@ -75,12 +75,6 @@ export async function Estudios({ estudios }: { estudios: Cv["estudios"] }) {
                   />
                   {e.institucion}
                 </p>
-                {e.estado === "en curso" && (
-                  // El grado estimado: la única fecha que se muestra (sin inicio).
-                  <p className="font-mono text-[12px] text-ink-2 tabular-nums">
-                    {e.periodo}
-                  </p>
-                )}
                 {e.nota && (
                   <p className="text-sm leading-relaxed text-ink-2">{e.nota}</p>
                 )}

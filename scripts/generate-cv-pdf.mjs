@@ -458,13 +458,13 @@ function columnaDerecha(doc, cv, labels, yInicial, sitio) {
       col.parrafo(ansi(item.titulo), { juntoCon: 24 });
       estilo(doc, "Helvetica", 8.8, NAVY);
       col.parrafo(ansi(item.institucion));
-      if (item.periodo) {
+      // Un estudio en curso dice solo «en curso»: ni inicio ni fin.
+      const cuando =
+        item.estado === "en curso"
+          ? `${labels.enCurso.charAt(0).toUpperCase()}${labels.enCurso.slice(1)}`
+          : item.periodo;
+      if (cuando) {
         estilo(doc, "Helvetica", 8.2, GRIS);
-        // Un estudio en curso dice «en curso» y su grado estimado, sin inicio.
-        const cuando =
-          item.estado === "en curso"
-            ? `${labels.enCurso.charAt(0).toUpperCase()}${labels.enCurso.slice(1)} · ${item.periodo}`
-            : item.periodo;
         col.parrafo(ansi(cuando));
       }
       col.espacio(5);

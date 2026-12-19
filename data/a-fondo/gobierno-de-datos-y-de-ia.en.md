@@ -730,14 +730,14 @@ a master's degree as a preferred requirement. My academic training consists of I
 Engineering with an emphasis in Analytical Data Intelligence, which I completed at the Pontificia
 Universidad Javeriana between 2009 and 2016; studies in Industrial Design at the same university,
 which were left half done; and the Master's in Artificial Intelligence Management at Universidad
-Ean, in progress, with expected graduation in the first half of 2028. To that training I add three
+Ean, in progress, with a planned dual degree in the Specialization in Machine Learning. To that training I add three
 earned credentials —Microsoft's DP-600 and two from IBM in data science, Python, SQL and R— and two
 tracks in progress since July 2026, AI-103 and AI-300.
 
 I do not present experience as a universal substitute for advanced education, nor do I dismiss the
 value of a graduate degree. A specialization or master's degree can provide guided research,
 conceptual depth and a formal learning structure. I do not yet hold a graduate degree: the master's
-is in progress and its expected graduation is the first half of 2028. In the meantime, when an
+is in progress. In the meantime, when an
 organization admits equivalence
 between education and experience, my track record allows a direct evaluation of the competences that
 requirement seeks to represent.
@@ -750,8 +750,7 @@ controls and their technical sheets; and among the agents there is one that deal
 standard I implement.
 
 If a position sets a graduate degree as a formal and irreplaceable requirement, I acknowledge it
-with transparency: the degree does not exist yet, and the master's is in progress with expected
-graduation in the first half of 2028. When the graduate degree works as an indicator of structured thinking, technical
+with transparency: the degree does not exist yet, and the master's is in progress. When the graduate degree works as an indicator of structured thinking, technical
 depth and the capacity to solve complex problems, my track record allows those qualities to be
 examined through demonstrable results and responsibilities.
 

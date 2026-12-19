@@ -253,10 +253,10 @@ export function buildChunks({
     "estudios",
     L.estudios,
     (cv.estudios ?? [])
-      .map(
-        (e) =>
-          `${e.titulo}, ${e.institucion}${e.periodo ? ` (${e.estado === "en curso" ? `${L.enCurso}, ` : ""}${e.periodo})` : ""}. ${e.nota ?? ""}`,
-      )
+      .map((e) => {
+        const cuando = e.estado === "en curso" ? L.enCurso : e.periodo;
+        return `${e.titulo}, ${e.institucion}${cuando ? ` (${cuando})` : ""}. ${e.nota ?? ""}`;
+      })
       .join(" · "),
     "#estudios",
     "CV",

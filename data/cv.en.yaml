@@ -30,7 +30,10 @@ identidad:
     TransMilenio and the one at Fundación CTIC, with more than 25 analytics
     products in Power BI, and designed on Microsoft Fabric the data platform
     of that startup; Microsoft-certified as a Fabric Analytics Engineer
-    (DP-600), on the way to AI-103 and AI-300. Want to know anything else?
+    (DP-600), on the way to AI-103 and AI-300. In training: I am studying
+    the Master's in Artificial Intelligence Management (Universidad Ean),
+    with a planned dual degree in the Specialization in Machine Learning.
+    Want to know anything else?
     Ask this résumé's chat.
   ubicacion: "Bogotá, Colombia · Open to international relocation and remote work"
   email: "mauricio.hmrc@gmail.com"
@@ -188,12 +191,10 @@ trayectoria:
 # `periodo` stays empty until you add the years — no date gets made up.
 estudios:
   # From the owner's "Hoja de vida 2024-I" PDF (2026-09-10); the fine content review belongs to S8.
-  # Master's in progress (owner's decision, 2026-12-19): no start date; only «in progress» and the expected graduation.
+  # Master's in progress (owner's decision, 2026-12-19 and 2026-12-20): only «in progress»; neither start nor end.
   - titulo: "Master's in Artificial Intelligence Management"
     institucion: "Universidad Ean · Bogotá"
-    periodo: "Expected graduation: first half of 2028"
     estado: en curso
-    finEstimado: "2028-06-30"
     icono: universidad
     logo: ean.svg
     logoAlto: 30
