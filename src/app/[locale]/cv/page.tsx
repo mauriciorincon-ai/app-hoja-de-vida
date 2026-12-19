@@ -187,10 +187,10 @@ export default async function CvPage({ params }: Params) {
                         <h4 className="text-base font-semibold text-ink-0">
                           {e.titulo} — {e.institucion}
                         </h4>
-                        {e.periodo && (
+                        {(e.estado === "en curso" || e.periodo) && (
                           <span className="font-mono text-[12px] text-ink-2 uppercase tabular-nums">
                             {e.estado === "en curso"
-                              ? `${tCert("enCurso")} · ${e.periodo}`
+                              ? tCert("enCurso")
                               : e.periodo}
                           </span>
                         )}

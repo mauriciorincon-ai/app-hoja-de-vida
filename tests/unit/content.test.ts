@@ -71,9 +71,11 @@ describe("content loader (data/*.yaml reales)", () => {
     for (const t of es.trayectoria) expect(t.periodo).toMatch(/\d{4}/);
   });
 
-  it("ningún estudio va sin año: «Sin fecha declarada» es un fallback, no un estado publicable", () => {
+  it("ningún estudio va sin año —salvo el «en curso», que no lleva ninguno—: «Sin fecha declarada» es un fallback, no un estado publicable", () => {
     for (const locale of ["es", "en"] as const)
-      for (const e of getCv(locale).estudios)
+      for (const e of getCv(locale).estudios.filter(
+        (x) => x.estado !== "en curso",
+      ))
         expect(e.periodo, `${locale}: ${e.titulo}`).toMatch(/\d{4}/);
   });
 
@@ -538,9 +540,9 @@ describe("el puesto propio y el corpus dicen el mismo año de inicio", () => {
         "la IA aplicada empieza en agosto de 2023 en Vesting; por mi cuenta, desde abril de 2024 planeo y diseño",
       ).map((d) => d.anio),
     ).toEqual(["2024"]);
-    expect(
-      iniciosDichos("Dash Agent se concibió y diseñó en 2026."),
-    ).toEqual([]);
+    expect(iniciosDichos("Dash Agent se concibió y diseñó en 2026.")).toEqual(
+      [],
+    );
     expect(
       iniciosDichos("una línea\nDesde abril de 2023,\nplaneo y diseño")[0]
         ?.linea,

@@ -138,19 +138,15 @@ export const cvSchema = z.object({
             .max(LOGO_ALTO_MAX)
             .default(LOGO_ALTO),
           // El estado de un estudio (2026-12-19), como el de una certificación:
-          // «en curso» se pinta con chip y NO lleva fecha de inicio (decisión del
-          // dueño): solo el grado estimado, en `periodo`, y su fecha ISO en
-          // `finEstimado`, que es la que vigila `estudioVencido`.
+          // «en curso» se pinta con chip y NO lleva fecha alguna (decisión del
+          // dueño, 2026-12-20): ni de inicio ni de grado estimado. Sin fecha no
+          // hay cambio de estado que vigilar; el dueño lo pasa a «terminado»
+          // cuando se gradúe.
           estado: z.enum(["terminado", "en curso"]).default("terminado"),
-          finEstimado: z
-            .string()
-            .regex(/^\d{4}-\d{2}-\d{2}$/, "finEstimado must be an ISO date")
-            .optional(),
         })
-        .refine((e) => e.estado === "terminado" || !!e.finEstimado, {
-          message:
-            "un estudio «en curso» declara `finEstimado` (el grado estimado)",
-          path: ["finEstimado"],
+        .refine((e) => e.estado === "terminado" || e.periodo.trim() === "", {
+          message: "un estudio «en curso» no lleva periodo: ni inicio ni fin",
+          path: ["periodo"],
         }),
     )
     .default([]),
