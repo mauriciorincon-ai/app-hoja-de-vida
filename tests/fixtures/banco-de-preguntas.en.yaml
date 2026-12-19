@@ -180,6 +180,9 @@ preguntas:
   - pregunta: "Does he have a postgraduate degree, a master's or a specialization?"
     espera: [estudios, origenes]
     familia: certificaciones
+  - pregunta: "Is he doing a master's degree?"
+    espera: [gobierno-de-datos-y-de-ia]
+    familia: certificaciones
   - pregunta: "Is he getting certified in anything right now?"
     espera: [certificaciones, como-aprendo]
     familia: certificaciones

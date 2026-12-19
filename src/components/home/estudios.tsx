@@ -50,15 +50,22 @@ export async function Estudios({ estudios }: { estudios: Cv["estudios"] }) {
                   <h3 className="font-display text-xl leading-snug font-medium text-ink-0">
                     {e.titulo}
                   </h3>
-                  <span
-                    // Sin fecha se dice en cursiva, no en gris claro: `ink-3`
-                    // no llega al contraste AA para texto (axe lo cazó).
-                    className={`shrink-0 font-mono text-[11px] tracking-[0.02em] text-ink-2 uppercase tabular-nums ${
-                      e.periodo ? "" : "italic"
-                    }`}
-                  >
-                    {e.periodo || t("sinPeriodo")}
-                  </span>
+                  {e.estado === "en curso" ? (
+                    // Mismo chip que «en curso» en Certificaciones.
+                    <span className="shrink-0 rounded-full bg-citron px-2.5 py-1 font-mono text-[11px] tracking-[0.02em] text-citron-ink uppercase">
+                      {t("enCurso")}
+                    </span>
+                  ) : (
+                    <span
+                      // Sin fecha se dice en cursiva, no en gris claro: `ink-3`
+                      // no llega al contraste AA para texto (axe lo cazó).
+                      className={`shrink-0 font-mono text-[11px] tracking-[0.02em] text-ink-2 uppercase tabular-nums ${
+                        e.periodo ? "" : "italic"
+                      }`}
+                    >
+                      {e.periodo || t("sinPeriodo")}
+                    </span>
+                  )}
                 </div>
                 <p className="flex items-center gap-1.5 font-mono text-[13px] text-ink-2">
                   <LogoDeFormacion
@@ -68,6 +75,12 @@ export async function Estudios({ estudios }: { estudios: Cv["estudios"] }) {
                   />
                   {e.institucion}
                 </p>
+                {e.estado === "en curso" && (
+                  // El grado estimado: la única fecha que se muestra (sin inicio).
+                  <p className="font-mono text-[12px] text-ink-2 tabular-nums">
+                    {e.periodo}
+                  </p>
+                )}
                 {e.nota && (
                   <p className="text-sm leading-relaxed text-ink-2">{e.nota}</p>
                 )}

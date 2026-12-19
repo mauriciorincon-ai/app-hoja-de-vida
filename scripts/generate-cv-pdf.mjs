@@ -460,7 +460,12 @@ function columnaDerecha(doc, cv, labels, yInicial, sitio) {
       col.parrafo(ansi(item.institucion));
       if (item.periodo) {
         estilo(doc, "Helvetica", 8.2, GRIS);
-        col.parrafo(ansi(item.periodo));
+        // Un estudio en curso dice «en curso» y su grado estimado, sin inicio.
+        const cuando =
+          item.estado === "en curso"
+            ? `${labels.enCurso.charAt(0).toUpperCase()}${labels.enCurso.slice(1)} · ${item.periodo}`
+            : item.periodo;
+        col.parrafo(ansi(cuando));
       }
       col.espacio(5);
     }
@@ -541,11 +546,18 @@ function hito(col, rol, { conDescripcion = false } = {}) {
 function altoDeHito(col, rol) {
   estilo(col.doc, "Helvetica", 8.8, TINTA);
   const textos = [rol.descripcion, ...(rol.bullets ?? [])].filter(Boolean);
-  return 45 + textos.reduce((n, texto) => n + col.alto(ansi(texto), { sangria: 9 }) + 2, 0);
+  return (
+    45 +
+    textos.reduce(
+      (n, texto) => n + col.alto(ansi(texto), { sangria: 9 }) + 2,
+      0,
+    )
+  );
 }
 
 /** Un hito sin `tipo` es un empleo: el YAML llega crudo, sin el default del esquema. */
-export const esProyectoPropio = (/** @type {{ tipo?: string }} */ h) => h.tipo === "proyectos-propios";
+export const esProyectoPropio = (/** @type {{ tipo?: string }} */ h) =>
+  h.tipo === "proyectos-propios";
 
 function columnaIzquierda(doc, cv, labels, yInicial) {
   const col = new Columna(doc, COL_IZQ.x, COL_IZQ.ancho, yInicial);
@@ -557,14 +569,17 @@ function columnaIzquierda(doc, cv, labels, yInicial) {
   // revirtió así el techo de dos páginas (2026-09-24): con sus logros el
   // PDF pasa a tres hojas, y la tercera es la que le da su lugar.
   col.seccion(labels.experiencia);
-  for (const rol of cv.trayectoria.filter((h) => !esProyectoPropio(h))) hito(col, rol);
+  for (const rol of cv.trayectoria.filter((h) => !esProyectoPropio(h)))
+    hito(col, rol);
   const propios = cv.trayectoria.filter(esProyectoPropio);
   // El título de la sección viaja con el hito ENTERO (rol, organización,
   // descripción y los seis logros): si no cabe en lo que queda de la página 2,
   // la sección abre la 3 con su título, en vez de partirse con el título solo
   // al pie de una hoja y los logros en la siguiente.
   if (propios.length > 0) {
-    col.seccion(labels.proyectosPropios, { juntoCon: altoDeHito(col, propios[0]) });
+    col.seccion(labels.proyectosPropios, {
+      juntoCon: altoDeHito(col, propios[0]),
+    });
   }
   for (const rol of propios) hito(col, rol, { conDescripcion: true });
 

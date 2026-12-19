@@ -9,6 +9,7 @@ allí el 2026-09-12:
 | --------------------- | ------------------------------- | ---------------------------------------- | ------------------------------------------ |
 | `javeriana.png`       | Pontificia Universidad Javeriana | `File:Javeriana.svg` (rasterizado a 120 px porque el SVG pesa 150 KB) | **Free Art License** — atribución: «Logo de la javeriana», Wikimedia Commons |
 | `british-council.svg` | British Council                 | `File:British Council (black logo).svg`  | Dominio público (forma simple / texto)     |
+| `ean.svg`             | Universidad Ean                 | `File:Universidad EAN logo.svg`          | Dominio público (declarada en Commons el 2026-12-19) |
 | `microsoft.svg`       | Microsoft                       | `File:Microsoft logo.svg` (el símbolo)   | Dominio público (forma simple)             |
 | `ibm.svg`             | IBM                             | `File:IBM logo.svg` (ocho barras)        | Dominio público (forma simple)             |
 
