@@ -213,9 +213,22 @@ preguntas:
     espera: [estudios, origenes]
     familia: certificaciones
     nota: >-
-      La respuesta honesta son los dos pregrados de la Javeriana. Antes de la
-      corrección de la fase 4 esta pregunta traía un párrafo que decía «esa
-      posición exige posgrado», que era el texto de la oferta y no el suyo.
+      2026-12-19: la respuesta honesta es que aún no tiene título de posgrado:
+      la Maestría en Gerencia en Inteligencia Artificial (Universidad Ean) está
+      en curso, con grado estimado en el primer semestre de 2028; antes de
+      eso, Ingeniería Industrial concluida y Diseño Industrial a la mitad, los
+      dos en la Javeriana. Antes de la corrección de la fase 4 esta pregunta
+      traía un párrafo que decía «esa posición exige posgrado», que era el
+      texto de la oferta y no el suyo.
+  - pregunta: "¿Está haciendo una maestría?"
+    espera: [gobierno-de-datos-y-de-ia]
+    familia: certificaciones
+    nota: >-
+      2026-12-19: la maestría en curso de la Ean. Fila neta nueva: la cifra de
+      «de afuera» sube de 180 a 181. Espera el documento que la contesta
+      entera —«Competencia demostrada mediante formación y experiencia», que
+      dice «en curso» y el grado estimado—: «Estudios» no entra al top-4 con
+      esta pregunta, porque ese documento repite «maestría» en tres fragmentos.
   - pregunta: "¿Se está certificando en algo en este momento?"
     espera: [certificaciones, como-aprendo]
     familia: certificaciones
