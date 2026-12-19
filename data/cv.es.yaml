@@ -36,8 +36,10 @@ identidad:
     análisis post-operacional de TransMilenio y el de la Fundación CTIC, con
     más de 25 productos analíticos en Power BI, y diseñé en Microsoft Fabric
     la plataforma de datos de esa startup; certificado por Microsoft como
-    Fabric Analytics Engineer (DP-600), en ruta al AI-103 y al AI-300.
-    ¿Quieres saber algo más? Pregúntaselo al chat de esta hoja de vida.
+    Fabric Analytics Engineer (DP-600), en ruta al AI-103 y al AI-300. En
+    formación: estudio la Maestría en Gerencia en Inteligencia Artificial
+    (Universidad Ean), con doble titulación proyectada en la Especialización
+    en Machine Learning. ¿Quieres saber algo más? Pregúntaselo al chat de esta hoja de vida.
   # La disponibilidad de reubicación es señal DELIBERADA para recruiters (pack §1)
   ubicacion: "Bogotá, Colombia · Abierto a reubicación internacional y trabajo remoto"
   email: "mauricio.hmrc@gmail.com"
@@ -199,12 +201,10 @@ trayectoria:
 # `periodo` va vacío hasta que pongas los años — no se inventa una fecha.
 estudios:
   # Del PDF «Hoja de vida 2024-I» del dueño (2026-09-10); la revisión fina del contenido es del S8.
-  # Maestría en curso (decisión del dueño, 2026-12-19): sin fecha de inicio; solo «en curso» y el grado estimado.
+  # Maestría en curso (decisión del dueño, 2026-12-19 y 2026-12-20): solo «en curso»; ni inicio ni fin.
   - titulo: "Maestría en Gerencia en Inteligencia Artificial"
     institucion: "Universidad Ean · Bogotá"
-    periodo: "Grado estimado: primer semestre de 2028"
     estado: en curso
-    finEstimado: "2028-06-30"
     icono: universidad
     logo: ean.svg
     logoAlto: 30
